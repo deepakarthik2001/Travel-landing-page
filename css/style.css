@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #0a3d62;
+    padding: 1rem;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+
+#menu-toggle {
+    display: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1.5rem;
+}
+
+
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    color: white;
+    cursor: pointer;
+}
+
+
+.hero {
+    height: 80vh;
+    background-image: url("../images/hero-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-overlay {
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    color: white;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+}
+
+.hero-content button {
+    margin-top: 1rem;
+    padding: 0.8rem 2rem;
+    border: none;
+    background-color: #f6b93b;
+    cursor: pointer;
+}
+
+
+.features {
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.features-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.feature-card {
+    background: #f1f1f1;
+    padding: 1.5rem;
+    width: 250px;
+}
+
+
+.destinations {
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.destination-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.destination-card {
+    width: 300px;
+}
+
+.destination-card img {
+    width: 100%;
+    max-width: 100%;
+}
+
+.contact {
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+form input,
+form textarea {
+    padding: 0.7rem;
+    margin-bottom: 1rem;
+}
+
+form button {
+    padding: 0.7rem;
+    background-color: #0a3d62;
+    color: white;
+    border: none;
+}
+
+
+footer {
+    background-color: #0a3d62;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+
+@media (max-width: 768px) {
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background-color: #0a3d62;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+    }
+
+    #menu-toggle:checked + .hamburger + .nav-links {
+        display: flex;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .features-container,
+    .destination-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+}
